@@ -2,7 +2,7 @@
 
 A form-based web application that turns user details into shareable profile cards. The Express server validates and tidies the submitted information, stores profiles and generates individual profile pages using safe HTML.
 
-**Live app:** Add your Render deployment link after deployment.
+**Live app:** https://profile-cards-generator.onrender.com
 
 **Built for:** Workora Full Stack Development – Task 2 (User Profile Card Generator)
 
